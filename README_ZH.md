@@ -184,7 +184,7 @@ Debug（`-Onone`）模拟器构建，结果偏保守。物理内核全是值类�
 
 ## 系列
 
-七款 UIKit 套件，同一标准——纯 Swift、无 SwiftUI、零第三方依赖，每个数字都由真实 Apple 工具上的 `XCTMetric` 实测；Gumroad 各 `$2.90`，前三款同时上架 Codester 为 `$15`：
+八款 UIKit 套件，同一标准——纯 Swift、无 SwiftUI、零第三方依赖，每个数字都由真实 Apple 工具上的 `XCTMetric` 实测；Gumroad 各 `$2.90`，前三款同时上架 Codester 为 `$15`：
 
 | 套件 | 是什么 | 购买 |
 |---|---|---|
@@ -195,6 +195,7 @@ Debug（`-Onone`）模拟器构建，结果偏保守。物理内核全是值类�
 | **VoiceSessionKit** | 面向 iOS 的实时语音会话引擎：会话状态机、打断策略、零分配 PCM 环形缓冲、vDSP 频谱、能量 VAD 与 UIKit 控件。 | [Gumroad](https://stephencolor.gumroad.com/l/swift-voice-session-kit?utm_source=github&utm_medium=repo&utm_campaign=swift-sheet-physics-kit) |
 | **ResumableUploadKit** | 经得起断网与 App 被杀的大文件上传：actor 协调器拒绝陈旧结果、流式分片 SHA-256/MD5/CRC-32、自适应分片、双槽防崩溃清单与 UIKit 进度中心。 | [Gumroad](https://stephencolor.gumroad.com/l/swift-resumable-upload-kit?utm_source=github&utm_medium=repo&utm_campaign=swift-sheet-physics-kit) |
 | **SheetPhysicsKit** *（本款）* | 物理驱动的底部弹窗：闭式解弹簧、带精确反解的橡皮筋、UIScrollView 同款投影与 `snapBias`、带 generation 令牌的状态机、嵌套滚动仲裁器、键盘 + intrinsic 档位、Reduce Motion / VoiceOver 与纯 UIKit 转场层。 | [Gumroad](https://stephencolor.gumroad.com/l/swift-sheet-physics-kit?utm_source=github&utm_medium=repo&utm_campaign=swift-sheet-physics-kit) |
+| **AgendaGridKit** | 扛得住夏令时、重叠与真实拖拽的日历时间轴：显式 Calendar 时间轴（23 h / 25 h 日）、带列宽扩展的重叠簇、带 `+N more` 的全天横幅、O(log N + K) 区间索引、吸附策略、generation 令牌异步提交 + 撤销/重做、可回收的可访问 UIKit 层。 | [Gumroad](https://stephencolor.gumroad.com/l/swift-agenda-grid-kit?utm_source=github&utm_medium=repo&utm_campaign=swift-sheet-physics-kit) |
 
 ## 许可
 
